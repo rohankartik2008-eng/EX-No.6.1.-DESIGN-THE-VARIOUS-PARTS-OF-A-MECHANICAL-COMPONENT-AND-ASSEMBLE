@@ -13,26 +13,28 @@ To Design the various parts of a mechanical component and assemble it using a bo
 
 ## COMMANDS USED:
 ### Align: 
-The Align tool allows you to align, distribute or organize selected elements, annotations, tags and text along the axis you specify. Furthermore, the Arrange feature will automatically neatly place your tags around the current view.
-The Align plug-in for Autodesk® Revit® can help to save time while producing complex drawings with large sets of annotation.
-Just select a few elements and the Align tool will sort them for you.
+1. Launch Autodesk Fusion 360, open a fresh design document, and set the workspace unit preference to millimeters (mm).
 
 ### Derive:
-Insert design elements such as Components, Bodies, Sketches, Work geometry, Flat patterns or parameters from another design.
-The inserted elements update with changes to the original design
+2. Start a new sketch on the XY plane and construct the base mounting plate profile, defining all key boundary dimensions and marking the exact locations for the pivot pin holes.
 
 ### Move: Moves the selected face, body, sketch, or construction geometry a specified distance or angle.
-Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
+
+
+3. Extrude the sketch profile to create the solid base plate body, then convert it into an independent component and save the file.
+
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+### 1. Launch Autodesk Fusion 360, open a fresh design document, and set the workspace unit preference to millimeters (mm).
+
 
 ### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+2. Start a new sketch on the XY plane and construct the base mounting plate profile, defining all key boundary dimensions and marking the exact locations for the pivot pin holes.
+
 
 ### STEP 3: 
-We place the base model onto the X-Y plane.
+3. Extrude the sketch profile to create the solid base plate body, then convert it into an independent component and save the file.
+
 
 ### STEP 4: Aligning the components
 Then we align the imported, Gear linkage model, in its respective slot of the base.
@@ -42,27 +44,62 @@ For aligning the component onto the base, we first select the “from” coordin
 ### STEP 5: 
 We follow the same steps for aligning the components onto their respective      slots on the base component.
 
+
+### 5. Create a new sketch to outline the inner parallel connecting links, ensuring accurate center-to-center hole spacing, then extrude the geometry to thickness.
+
+
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
 ## INPUT: 
 
 #### LINKAGE
+
+
+8. Open a new assembly design workspace and insert all component parts—the base plate, two spur gears, two inner links, and two gripper jaws
+
 ![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
 
 #### BASE PLATE  
+
+9. Ground the base mounting plate in place or apply a rigid joint relative to the origin so it remains fixed as the reference frame.
+
+
 ![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
 
 #### GEAR LINKAGE
+
+10. Create Revolute joints between the central holes of the two spur gears and their respective pivot posts on the base plate.
+
+
 ![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
 
 #### FINGER
+
+11. Manually adjust the rotational alignment of one gear slightly so that its gear teeth cleanly mesh into the gear gaps of the opposite gear without body overlap.
+
+
 ![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
 
 #### ASSEMBLED VIEW
+
+12. Establish a Motion Link between both gear revolute joints using a -1 ratio, compelling them to rotate in opposite directions at matching angular velocities.
+
+
 ![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
 
+
+13 . Enable Contact Sets or drag one of the gears around its axis to test the full range of motion, confirming that the gripper jaws open and close synchronously.
+
+
+14. Save the final assembly file, then create a new 2D Engineering Drawing document to generate orthographic projection views and exploded views for technical documentation.
+
+
+
 ## OUTPUT:
+<img width="1005" height="701" alt="Screenshot 2026-12-02 140950" src="https://github.com/user-attachments/assets/3588963c-e206-487e-94ed-eafea9aeac04" />
+
+<img width="532" height="292" alt="WhatsApp Image 2026-12-06 at 7 16 48 PM (1)" src="https://github.com/user-attachments/assets/7049e894-425e-493a-8b04-83a5f07c91a9" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
